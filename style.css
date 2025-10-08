@@ -1,0 +1,281 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---------------- Responsive Design ---------------- */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    gap: 40px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .hero img {
+    margin: 3rem auto 0 auto;
+    width: 320px;
+  }
+
+  .destinations, .services, .booking-steps, .testimonials, .feedback {
+    padding: 40px 20px;
+  }
+
+  .cards, .service-cards, .testimonial-cards {
+    gap: 20px;
+  }
+
+  .card, .service-card, .testimonial-card {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .booking-steps .content-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .booking-steps .text-content,
+  .booking-steps .card-content {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .feedback .content-wrapper {
+    flex-direction: column;
+  }
+
+  .feedback-form, .feedback-image {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .feedback-form h2 {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .feedback-form button {
+    margin: 0 auto;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  /* Navbar */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #ffec9e;
+    padding: 20px 0;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .navbar {
+    position: relative;
+  }
+
+  .navbar .menu-toggle {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+    color: #ff8b26;
+  }
+
+  .contact-btn {
+    display: none;
+  }
+
+  /* Hero */
+  .hero h1 {
+    font-size: 52px;
+  }
+
+  .hero-text button {
+    width: 100%;
+    padding: 12px 0;
+  }
+
+  .hero img {
+    width: 260px;
+  }
+
+  /* Sections */
+  .destinations h2,
+  .services h2,
+  .booking-steps h2,
+  .testimonials h2 {
+    font-size: 36px;
+  }
+
+  .service-card h3 {
+    font-size: 20px;
+  }
+
+  .feedback-form {
+    width: 100%;
+  }
+
+  .form-group {
+    width: 100%;
+  }
+
+  .feedback-form button {
+    width: 100%;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-column {
+    min-width: 100%;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+/* Very small phones (≤480px) */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 36px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .service-card {
+    height: auto;
+  }
+
+  .testimonial-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+}

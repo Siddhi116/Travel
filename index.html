@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Website</title>
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+
+
+  
+
+<!-- Hero Section -->
+
+
+<!-- Top Destinations Section -->
+
+
+<!-- Services Section -->
+
+
+<!-- Booking Steps Section -->
+
+
+<!-- Left Side Text -->
+
+
+<!-- Right Side Card -->
+
+
+
+<!-- Testimonials Section -->
+
+<!-- Testimonial Card 1 -->
+
+
+
+
+
+<!-- Feedback Section -->
+
+
+<!-- Feedback Form -->
+
+<!-- Feedback Image -->
+
+
+
+<!-- Footer Section - FIXED -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="./script.js"></script>
+<script>
+  
+  // Mobile menu toggle
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+menuToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+});
+// Function to check if element is in viewport
+function isInViewport(element) {
+const rect = element.getBoundingClientRect();
+return (
+rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.8 &&
+rect.bottom >= 0
+);
+}
+
+// Function to add animate class to elements in viewport
+function handleScrollAnimation() {
+const elements = document.querySelectorAll('.hero-text, .hero img, .destinations h2, .card, .services h2, .service-card, .footer-column, .footer-bottom, .text-content, .step, .booking-steps button, .card-content, .testimonials h2, .testimonial-card, .feedback-form, .form-group, .feedback-form button, .feedback-image');
+
+elements.forEach(element => {
+if (isInViewport(element)) {
+element.classList.add('animate');
+}
+});
+}
+
+// Navbar scroll effect
+function handleNavbarScroll() {
+const navbar = document.querySelector('.navbar');
+if (window.scrollY > 50) {
+navbar.classList.add('scrolled');
+} else {
+navbar.classList.remove('scrolled');
+}
+}
+
+// Initialize animations on page load
+document.addEventListener('DOMContentLoaded', function() {
+// Trigger initial check
+handleScrollAnimation();
+handleNavbarScroll();
+
+// Add scroll event listener
+window.addEventListener('scroll', function() {
+handleScrollAnimation();
+handleNavbarScroll();
+});
+
+// Add animation to hero section immediately
+setTimeout(() => {
+document.querySelector('.hero-text').classList.add('animate');
+document.querySelector('.hero img').classList.add('animate');
+}, 300);
+});
+</script>
+</body>
+</html>
